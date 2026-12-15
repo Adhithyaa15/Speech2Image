@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1.5 2.5 47 43">
+  <!-- Vector copy of the speaker icon used in the paper's result figures. -->
+  <defs>
+    <linearGradient id="cone" x1="0" y1="3" x2="0" y2="44.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a7fb3"/>
+      <stop offset=".27" stop-color="#3d92d4"/>
+      <stop offset=".34" stop-color="#40a3ef"/>
+      <stop offset=".66" stop-color="#40a3ef"/>
+      <stop offset=".73" stop-color="#3d94d7"/>
+      <stop offset="1" stop-color="#3c85bc"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.3" y="16.6" width="11.6" height="14.8" rx="2.6" fill="#5f6165"/>
+  <path d="M13.4 16.6 L30.6 3.9 Q32.9 2.6 32.9 5.4 L32.9 41.9 Q32.9 44.6 30.6 43.3 L13.4 31.4 Z" fill="url(#cone)"/>
+  <g stroke="#707070" stroke-width="2.1" stroke-linecap="round" fill="none">
+    <path d="M37.2 16.3 L43.6 9.6"/>
+    <path d="M36.8 24 L46.6 24"/>
+    <path d="M37.2 31.2 L43.6 37.8"/>
+  </g>
+</svg>

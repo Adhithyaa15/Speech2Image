@@ -1,0 +1,377 @@
+body{font-family:Arial,sans-serif;background:#f8fafc}.hero{padding:90px 0;background:linear-gradient(135deg,#eef5ff,#fff)}.placeholder{height:350px;border:2px dashed #bbb;display:flex;align-items:center;justify-content:center;border-radius:16px;background:white}section{scroll-margin-top:80px}
+
+/* ===============================
+   Teaser Image
+==================================*/
+
+.teaser-img{
+    width:50%;
+    max-width:700px;
+    height:auto;
+    border-radius:20px;
+    transition:0.4s ease;
+}
+
+.teaser-img:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 45px rgba(0,0,0,0.18);
+}
+
+
+
+/*====================================
+ Architecture Section
+====================================*/
+
+#method{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+#method h2{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.architecture-img{
+
+    width:95%;
+    max-width:1100px;
+    height:auto;
+
+    border-radius:18px;
+
+    transition:0.4s ease;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.15);
+
+}
+
+.architecture-img:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.figure-caption{
+
+    max-width:1150px;
+
+    margin:auto;
+
+    margin-top:20px;
+
+    color:#555;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    text-align:justify;
+
+    background:#ffffff;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border-left:5px solid #2563EB;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+
+/*====================================
+ Abstract
+====================================*/
+
+#abstract{
+
+    padding-top:80px;
+    padding-bottom:80px;
+
+}
+
+.abstract-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+    border-left:6px solid #2563EB;
+
+}
+
+.abstract-card p{
+
+    text-align:justify;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#444;
+
+    margin-bottom:22px;
+
+}
+
+.abstract-card strong{
+
+    color:#2563EB;
+
+}
+
+
+
+/*====================================
+        Experimental Results
+====================================*/
+
+#results{
+
+    padding-top:80px;
+    padding-bottom:80px;
+
+}
+
+#results h2{
+
+    font-size:42px;
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+#results .lead{
+
+    max-width:900px;
+
+    margin:auto;
+
+    color:#555;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+.result-section{
+
+    margin-top:80px;
+
+}
+
+.result-section h3{
+
+    font-size:34px;
+
+    color:#2563EB;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.result-section p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#555;
+
+    text-align:justify;
+
+    margin-bottom:30px;
+
+}
+
+.results-image{
+
+    width:100%;
+
+    border-radius:18px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.results-image:hover{
+
+    transform:scale(1.01);
+
+}
+
+.figure-caption{
+
+    max-width:1100px;
+
+    margin:25px auto 0;
+
+    background:#fff;
+
+    padding:20px;
+
+    border-left:5px solid #2563EB;
+
+    border-radius:12px;
+
+    color:#555;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    text-align:justify;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.video-card{
+
+    background:#fff;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    margin-top:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.video-card h5{
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+
+/*====================================
+ Conference Badge
+====================================*/
+
+.conference-badge{
+
+    margin-top:15px;
+    margin-bottom:25px;
+
+}
+
+.conference-badge .badge{
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    letter-spacing:0.3px;
+
+    padding:12px 24px;
+
+}
+
+
+/*====================================
+ Input speech audio (click-to-play on result figures, see js/audio.js)
+====================================*/
+
+/* The wrapper takes over the figure's hover zoom so the buttons move with the image. */
+.audio-figure{
+    position:relative;
+    display:inline-block;
+    width:100%;
+    transition:.4s;
+}
+
+.audio-figure:hover{
+    transform:scale(1.01);
+}
+
+.audio-figure .results-image{
+    vertical-align:top;
+}
+
+.audio-figure .results-image:hover{
+    transform:none;
+}
+
+.audio-hotspot{
+    position:absolute;
+    padding:0;
+    margin:0;
+    border:0;
+    background:transparent;
+    border-radius:10px;
+    cursor:pointer;
+    transition:background-color .2s, box-shadow .2s;
+}
+
+.audio-hotspot:hover,
+.audio-hotspot:focus-visible{
+    background:rgba(37,99,235,.07);
+    box-shadow:inset 0 0 0 2px rgba(37,99,235,.35);
+    outline:none;
+}
+
+.audio-hotspot.playing{
+    background:rgba(37,99,235,.10);
+    box-shadow:inset 0 0 0 3px #2563EB;
+}
+
+.audio-speaker{
+    position:absolute;
+    height:auto;
+    transform:translate(-50%,-50%);
+    pointer-events:none;
+}
+
+.audio-bar{
+    position:absolute;
+    transform:translateX(-50%);
+    min-height:3px;
+    border-radius:999px;
+    background:#d6dce6;
+}
+
+/* larger click target for seeking */
+.audio-bar::before{
+    content:"";
+    position:absolute;
+    left:-4px;
+    right:-4px;
+    top:-10px;
+    bottom:-10px;
+}
+
+.audio-bar-fill{
+    position:absolute;
+    left:0;
+    top:0;
+    bottom:0;
+    width:0;
+    border-radius:inherit;
+    background:#2563EB;
+}
